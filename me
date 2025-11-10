@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman | Senior Healthcare Operations Strategist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3730a3',
+                        accent: '#0d9488'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-in-left': 'slideInLeft 0.8s ease-out',
+                        'slide-in-right': 'slideInRight 0.8s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: 0 },
+                            '100%': { opacity: 1 }
+                        },
+                        slideInLeft: {
+                            '0%': { transform: 'translateX(-100px)', opacity: 0 },
+                            '100%': { transform: 'translateX(0)', opacity: 1 }
+                        },
+                        slideInRight: {
+                            '0%': { transform: 'translateX(100px)', opacity: 0 },
+                            '100%': { transform: 'translateX(0)', opacity: 1 }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        .slider-container {
+            height: auto;
+            overflow: hidden;
+        }
+        .slider {
+            transition: transform 0.5s ease-in-out;
+        }
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 backdrop-blur-md bg-opacity-90 border-b border-gray-200">
+        <div class="container mx-auto px-4 py-6 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold text-primary animate-float">Aman</h1>
+                <p class="text-gray-600">Senior Healthcare Operations Strategist</p>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="#about" class="font-medium hover:text-primary transition transform hover:scale-105">About</a></li>
+                    <li><a href="#expertise" class="font-medium hover:text-primary transition transform hover:scale-105">Expertise</a></li>
+                    <li><a href="#results" class="font-medium hover:text-primary transition transform hover:scale-105">Results</a></li>
+                    <li><a href="#contact" class="font-medium hover:text-primary transition transform hover:scale-105">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-20 overflow-hidden relative">
+        <div id="particles-js"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="slider-container mb-6">
+                    <div class="slider">
+                        <h1 class="text-4xl md:text-5xl font-bold mb-6 slide-in-left">Transforming Healthcare Operations at Scale</h1>
+                        <h1 class="text-4xl md:text-5xl font-bold mb-6 slide-in-right hidden">Strategic Operations Leadership</h1>
+                        <h1 class="text-4xl md:text-5xl font-bold mb-6 slide-in-left hidden">Driving Operational Excellence</h1>
+                    </div>
+                </div>
+                <div class="slider-container mb-8">
+                    <div class="slider">
+                        <p class="text-xl mb-8 text-blue-100 slide-in-left">60+ FTE Leadership | $2.5M Revenue Orchestration | Multi-Site Clinical Operations</p>
+                        <p class="text-xl mb-8 text-blue-100 slide-in-right hidden">Healthcare Transformation | Operations Scaling | Revenue Optimization</p>
+                        <p class="text-xl mb-8 text-blue-100 slide-in-left hidden">Strategic Advisory | Team Leadership | Digital Integration</p>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in">
+                    <a href="#contact" class="bg-white text-primary font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-gray-100 transition transform hover:scale-105 duration-300">Connect to Make an Impact</a>
+                    <a href="#results" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-lg hover:bg-white hover:text-primary transition transform hover:scale-105 duration-300">View Results</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12">Positioning as a Top-Tier Consultant</h2>
+                <div class="flex flex-col md:flex-row gap-10 items-center">
+                    <div class="md:w-1/3 flex justify-center">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-full w-48 h-48 flex items-center justify-center">
+                            <i class="fas fa-user-md text-6xl text-gray-400"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h3 class="text-2xl font-semibold mb-4">Senior Healthcare Operations Strategist</h3>
+                        <p class="mb-4 text-gray-600">With 6+ years of healthcare operations experience across India and the US, I orchestrate complex clinical operations at scale. My approach combines strategic thinking with operational excellence to deliver measurable business impact in healthcare environments.</p>
+                        <p class="mb-4 text-gray-600">Currently based in Vancouver, Canada with valid PGWP until June 2027, I'm pursuing a Post-Bacc Diploma in Technical Management at KPU (graduating 2025) while targeting senior consultant roles in MBB and Big 4 firms.</p>
+                        <div class="flex flex-wrap gap-3 mt-6">
+                            <span class="bg-blue-100 text-primary px-4 py-2 rounded-full text-sm font-medium">Healthcare Operations</span>
+                            <span class="bg-blue-100 text-primary px-4 py-2 rounded-full text-sm font-medium">Multi-Site Management</span>
+                            <span class="bg-blue-100 text-primary px-4 py-2 rounded-full text-sm font-medium">Revenue Optimization</span>
+                            <span class="bg-blue-100 text-primary px-4 py-2 rounded-full text-sm font-medium">Team Leadership</span>
+                            <span class="bg-blue-100 text-primary px-4 py-2 rounded-full text-sm font-medium">Digital Transformation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Areas of Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-hospital text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Healthcare Operations</h3>
+                    <p class="text-gray-600">Orchestrating complex clinical operations across multi-site environments with focus on compliance, efficiency, and patient outcomes.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Team Leadership</h3>
+                    <p class="text-gray-600">Leading 60+ FTE teams across 6 clinical locations with 3 direct reports, building scalable leadership models and SOPs.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Revenue Optimization</h3>
+                    <p class="text-gray-600">Implementing workflows that drive $2.5M+ annual revenue orchestration through operational efficiency and process optimization.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-laptop-code text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Digital Health Integration</h3>
+                    <p class="text-gray-600">Managing multi-system EMR integration (Athena, eClinicalWorks) and implementing digital transformation workflows.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-file-contract text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Compliance & Quality</h3>
+                    <p class="text-gray-600">Ensuring HIPAA compliance and maintaining 99% insurance verification accuracy across clinical operations.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-expand-arrows-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Scalable Operations</h3>
+                    <p class="text-gray-600">Building systems and processes that scale across 30+ clinical sites while maintaining operational excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Proven Results</h2>
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-gradient-to-r from-primary to-secondary rounded-2xl p-8 text-white mb-12">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div>
+                            <div class="text-3xl font-bold">60+</div>
+                            <div>FTE Managed</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold">$2.5M+</div>
+                            <div>Annual Revenue</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold">30+</div>
+                            <div>Clinical Sites</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold">6</div>
+                            <div>Locations</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="border-l-4 border-primary pl-6 py-2">
+                        <h3 class="text-xl font-bold">Scaled Healthcare Operations 10x</h3>
+                        <p class="text-gray-600 mt-2">Orchestrated expansion from 6 to 60 FTE across 6 clinical locations and 30+ sites by architecting SOPs and deploying a scalable team leadership model.</p>
+                    </div>
+                    <div class="border-l-4 border-accent pl-6 py-2">
+                        <h3 class="text-xl font-bold">Revenue Optimization Workflows</h3>
+                        <p class="text-gray-600 mt-2">Implemented operational workflows that achieved $2.5M annual revenue orchestration while maintaining 99% insurance verification accuracy.</p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-6 py-2">
+                        <h3 class="text-xl font-bold">Multi-System EMR Integration</h3>
+                        <p class="text-gray-600 mt-2">Led integration of Athena and eClinicalWorks EMR systems across multi-site clinical operations, improving data consistency and operational efficiency.</p>
+                    </div>
+                    <div class="border-l-4 border-accent pl-6 py-2">
+                        <h3 class="text-xl font-bold">Market Expansion & Acquisition</h3>
+                        <p class="text-gray-600 mt-2">Spearheaded MA scouting across 5 US states and conducted clinic acquisition evaluations, positioning organization for strategic growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Leadership Recognition</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user-tie text-2xl text-gray-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">US-Based CEO</h4>
+                            <p class="text-gray-600">Healthcare Organization</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Aman's ability to scale operations while maintaining quality standards is exceptional. His systematic approach to healthcare operations transformed our organization's efficiency and revenue generation capabilities."</p>
+                    <div class="flex text-amber-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12">Connect With Me</h2>
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-6">Targeting Senior Consultant Roles</h3>
+                        <p class="text-gray-600 mb-8">Seeking MBB/Big 4 consulting roles in healthcare operations, digital transformation, and operational excellence. Based in Vancouver with pan-Canada flexibility.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">Location</div>
+                                    <div class="text-gray-600">Vancouver, BC (PGWP valid until June 2027)</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-graduation-cap text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">Education</div>
+                                    <div class="text-gray-600">Post-Bacc Diploma in Technical Management (KPU, 2025)</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fab fa-linkedin-in text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">LinkedIn</div>
+                                    <div class="text-gray-600">linkedin.com/in/yourprofile</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <form class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-gradient-to-r from-primary to-secondary text-white font-bold py-3 px-8 rounded-lg shadow hover:opacity-90 transition">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold">Aman</h3>
+                    <p class="text-gray-400">Senior Healthcare Operations Strategist</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Aman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form submission handling
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! I will get back to you soon.');
+                form.reset();
+            });
+        }
+
+        // Sliding text animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const sliders = document.querySelectorAll('.slider');
+            
+            sliders.forEach(slider => {
+                const slides = slider.querySelectorAll('h1, p');
+                let currentSlide = 0;
+                
+                function showSlide(index) {
+                    slides.forEach((slide, i) => {
+                        if (i === index) {
+                            slide.classList.remove('hidden');
+                            slide.classList.add('slide-in-left');
+                        } else {
+                            slide.classList.add('hidden');
+                            slide.classList.remove('slide-in-left', 'slide-in-right');
+                        }
+                    });
+                }
+                
+                function nextSlide() {
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    showSlide(currentSlide);
+                    
+                    // Alternate animation direction
+                    slides[currentSlide].classList.remove('slide-in-left', 'slide-in-right');
+                    if (currentSlide % 2 === 0) {
+                        slides[currentSlide].classList.add('slide-in-left');
+                    } else {
+                        slides[currentSlide].classList.add('slide-in-right');
+                    }
+                }
+                
+                // Show first slide immediately
+                showSlide(currentSlide);
+                
+                // Change slide every 4 seconds
+                setInterval(nextSlide, 4000);
+            });
+        });
+
+        // Initialize particles.js
+        setTimeout(function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: {
+                            value: 80,
+                            density: {
+                                enable: true,
+                                value_area: 800
+                            }
+                        },
+                        color: {
+                            value: "#ffffff"
+                        },
+                        shape: {
+                            type: "circle",
+                            stroke: {
+                                width: 0,
+                                color: "#000000"
+                            }
+                        },
+                        opacity: {
+                            value: 0.5,
+                            random: true,
+                            anim: {
+                                enable: true,
+                                speed: 1,
+                                opacity_min: 0.1,
+                                sync: false
+                            }
+                        },
+                        size: {
+                            value: 3,
+                            random: true,
+                            anim: {
+                                enable: true,
+                                speed: 2,
+                                size_min: 0.1,
+                                sync: false
+                            }
+                        },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: "#ffffff",
+                            opacity: 0.4,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 1,
+                            direction: "none",
+                            random: true,
+                            straight: false,
+                            out_mode: "out",
+                            bounce: false,
+                            attract: {
+                                enable: true,
+                                rotateX: 600,
+                                rotateY: 1200
+                            }
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: {
+                                enable: true,
+                                mode: "repulse"
+                            },
+                            onclick: {
+                                enable: true,
+                                mode: "push"
+                            },
+                            resize: true
+                        }
+                    },
+                    retina_detect: true
+                });
+            }
+        }, 1000);
+    </script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</body>
+</html>
